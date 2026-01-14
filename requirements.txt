@@ -1,0 +1,35 @@
+# YouTube Study Assistant - Dependencias del proyecto
+
+# Extracción de contenido de YouTube
+yt-dlp>=2023.12.30
+
+# Interfaz Gráfica
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# OCR y Captura de Pantalla
+pytesseract>=0.3.10
+mss>=9.0.0
+opencv-python>=4.8.0
+
+# Reconocimiento de Voz
+SpeechRecognition>=3.10.0
+# PyAudio se instalará mediante setup_dependencies.py (requiere wheels en Windows)
+
+# Atajos Globales y Control de Teclado
+pynput>=1.7.6
+keyboard>=0.13.5
+
+# Gestión de Portapapeles
+pyperclip>=1.8.2
+
+# Utilidades adicionales
+requests>=2.31.0
+
+# Utilidades estándar (incluidas en Python, listadas para referencia)
+# pathlib - Manejo de rutas de archivos
+# logging - Sistema de logs
+# re - Expresiones regulares
+# datetime - Manejo de fechas
+# threading - Multithreading
+# queue - Comunicación thread-safe
